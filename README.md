@@ -1,0 +1,2 @@
+# Remove_and_Apply_gMSA_to_ScheduledTask
+Remove_and_Apply_gMSA_to_ScheduledTask in Windows Server.
